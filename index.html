@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SanovaDelight | Traditional Taste • Modern Twist</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23faf6f0'/><text x='22' y='67' font-family='Georgia, serif' font-weight='bold' font-size='54' fill='%23b52b45'>S</text><text x='52' y='67' font-family='Georgia, serif' font-weight='bold' font-size='54' fill='%231b4d2e'>N</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header id="top" class="site-header">
+    <div class="container nav-bar">
+      <a href="#top" class="brand-logo" aria-label="SanovaDelight Home">
+        <svg class="logo-svg" viewBox="0 0 84 64" width="46" height="36" aria-hidden="true">
+          <path d="M31 16 C31 9, 15 9, 15 20 C15 31, 33 30, 33 44 C33 54, 14 55, 13 44 C12 38, 19 36, 22 40" fill="none" stroke="#b52b45" stroke-width="5.5" stroke-linecap="round"/>
+          <path d="M23 14 C36 24, 43 52, 53 52 C58 52, 59 46, 55 43" fill="none" stroke="#e09428" stroke-width="4" stroke-linecap="round"/>
+          <path d="M41 52 V14 L66 50 V14" fill="none" stroke="#1b4d2e" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M54 15 C54 6, 65 4, 67 11 C61 13, 57 15, 54 15 Z" fill="#2b8a3e"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Sanova<span class="brand-delight">Delight</span></span>
+          <small class="brand-sub">TRADITIONAL TASTE • MODERN TWIST</small>
+        </span>
+      </a>
+
+      <nav id="primaryNav" class="nav-drawer" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#products">Signature Delights</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#pricing">Packs</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle Menu">&#9776;</button>
+        <a href="#contact" class="btn btn-order">Order</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-stack">
+        <p class="eyebrow">TRADITIONAL TASTE • MODERN TWIST</p>
+        <h1 id="hero-heading">Sanova<span class="brand-delight">Delight</span></h1>
+        <p id="welcomeMessage" class="tagline">
+          Homemade snacks, traditional sweets, tangy pickles &amp; aromatic karam podis crafted for everyday joy.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#products" class="btn btn-primary">Explore Delights &#8594;</a>
+          <button type="button" id="specialBtn" class="btn btn-amber-outline">Today's Kitchen Note</button>
+        </div>
+
+        <div class="hero-banner">
+          <img
+            src="images/discription.jpeg" 
+            alt="Homemade laddoos, spice bowls, savory mixture, and jars of pickles arranged on a table"
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Story -->
+    <section id="about" class="section-compact" aria-labelledby="about-heading">
+      <div class="container">
+        <article class="story-box">
+          <h2 id="about-heading">Our Story</h2>
+          <p>
+            Dedicated exclusively to small-batch snacks, sweets, pickles, and karam podis made with roasted grains, stone-ground spices, and zero preservatives.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Signature Delights: Snacks, Sweets, Pickles & Karam Podis -->
+    <section id="products" class="section-compact" aria-labelledby="products-heading">
+      <div class="container">
+        <h2 id="products-heading">Signature Delights</h2>
+
+        <div class="delight-list">
+          <article class="delight-row">
+            <img
+              src="images/kandipodi.jpeg"
+              alt="Bowl of freshly ground karam podi spice blend"
+              class="delight-thumb"
+            >
+            <div class="delight-info">
+              <h3>Kandi &amp; Karam Podi</h3>
+              <p>Roasted lentils, red chillies, garlic &amp; curry leaves ground fresh.</p>
+              <div class="delight-footer">
+                <span class="price">&#8377;140 <span class="unit">/ 200g</span></span>
+                <button type="button" class="btn-add" data-item="Kandi &amp; Karam Podi (&#8377;140)">Add</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="delight-row">
+            <img
+              src="images/ragiladdu.jpeg"
+              alt="Plate of homemade sweet laddoos"
+              class="delight-thumb"
+            >
+            <div class="delight-info">
+              <h3>Ragi &amp; Jaggery Laddoos</h3>
+              <p>Wholesome finger-millet sweet laddoos with jaggery &amp; cardamom.</p>
+              <div class="delight-footer">
+                <span class="price">&#8377;180 <span class="unit">/ 6 pcs</span></span>
+                <button type="button" class="btn-add" data-item="Ragi &amp; Jaggery Laddoos (&#8377;180)">Add</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="delight-row">
+            <img
+              src="images/mango.jpeg"
+              alt="Jar of tangy mango pickle and spice bowls"
+              class="delight-thumb"
+            >
+            <div class="delight-info">
+              <h3>Sun-Cured Mango Pickle</h3>
+              <p>Tangy raw mango pickle cured with mustard, fenugreek &amp; chilli.</p>
+              <div class="delight-footer">
+                <span class="price">&#8377;220 <span class="unit">/ 250g</span></span>
+                <button type="button" class="btn-add" data-item="Sun-Cured Mango Pickle (&#8377;220)">Add</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="delight-row">
+            <img
+              src="images/mixture.jpeg"
+              alt="Bowl of crispy savory snack mixture"
+              class="delight-thumb"
+            >
+            <div class="delight-info">
+              <h3>Crispy Snack Mixture</h3>
+              <p>Crunchy roasted poha, peanuts, chana dal &amp; curry leaf snack.</p>
+              <div class="delight-footer">
+                <span class="price">&#8377;120 <span class="unit">/ 250g</span></span>
+                <button type="button" class="btn-add" data-item="Crispy Snack Mixture (&#8377;120)">Add</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="delight-row">
+            <img
+              src="images/nuts.jpeg"
+              alt="Bowl of roasted spiced snack nuts and seeds"
+              class="delight-thumb"
+            >
+            <div class="delight-info">
+              <h3>Roasted Nut &amp; Seed Snack</h3>
+              <p>Lightly spiced dry snack mix roasted in small batches.</p>
+              <div class="delight-footer">
+                <span class="price">&#8377;200 <span class="unit">/ 150g</span></span>
+                <button type="button" class="btn-add" data-item="Roasted Nut &amp; Seed Snack (&#8377;200)">Add</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="delight-row">
+            <img
+              src="images/prawn.jpeg"
+              alt="A jar of prawn pickle"
+              class="delight-thumb"
+            >
+            <div class="delight-info">
+              <h3>Prawn Pickle</h3>
+              <p>Curated jar of traditional spicy, testy &amp;homemade karam podi.</p>
+              <div class="delight-footer">
+                <span class="price">&#8377;800 <span class="unit">/ 500g</span></span>
+                <button type="button" class="btn-add" data-item="Spicy &amp; Testy (&#8377;800)">Add</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p id="selectionNotice" class="selection-notice" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="section-compact" aria-labelledby="steps-heading">
+      <div class="container">
+        <h2 id="steps-heading">How It Works</h2>
+
+        <ol class="step-strip-list">
+          <li class="step-strip">
+            <span class="step-badge">01</span>
+            <span class="step-title">Pick Sweets, Snacks, Pickles or Podis</span>
+          </li>
+          <li class="step-strip">
+            <span class="step-badge">02</span>
+            <span class="step-title">Send an Enquiry</span>
+          </li>
+          <li class="step-strip">
+            <span class="step-badge">03</span>
+            <span class="step-title">Freshly Packed &amp; Delivered</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="section-compact" aria-labelledby="gallery-heading">
+      <div class="container">
+        <h2 id="gallery-heading">Snacks, Sweets &amp; Spice Gallery</h2>
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <img
+              src="images/snacks.jpeg"
+              alt="Golden homemade savory snacks on a platter"
+            >
+            <figcaption>Crispy evening snacks</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img
+              src="images/spices.jpeg"
+              alt="Whole spices and pods for karam podi and pickles"
+            >
+            <figcaption>Whole spices for podis &amp; pickles</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img
+              src="images/laddu.jpeg"
+              alt="Homemade sweet laddoos arranged on a plate"
+            >
+            <figcaption>Homemade sweet laddoos</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Table -->
+    <section id="pricing" class="section-compact" aria-labelledby="pricing-heading">
+      <div class="container">
+        <h2 id="pricing-heading">Combo Packs</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Pack</th>
+                <th scope="col">Contents</th>
+                <th scope="col">Price</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Podi &amp; Pickle Duo</td>
+                <td>Karam Podi (200g) + Mango Pickle (250g)</td>
+                <td class="price">&#8377;340</td>
+              </tr>
+              <tr>
+                <td>Snack &amp; Sweet Box</td>
+                <td>Snack Mixture (250g) + Roasted Nut Snack (150g) + 4 Laddoos</td>
+                <td class="price">&#8377;440</td>
+              </tr>
+              <tr>
+                <td>Grand Festive Box</td>
+                <td>Prawn Pickle(500g) + 1 Karam Podi + 1 Pickle jar</td>
+                <td class="price">&#8377;1000</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Enquiry -->
+    <section id="contact" class="section-compact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div class="contact-card">
+          <h2 id="contact-heading">Enquiry &amp; Contact</h2>
+          <p class="contact-copy">Order snacks, sweets, pickles, or karam podis—we reply within a day.</p>
+          <ul class="contact-list">
+            <li><strong>Email:</strong> hello@sanovadelight.example</li>
+            <li><strong>Phone:</strong> +91 9553071896</li>
+          </ul>
+          <div class="social-links">
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <a href="#top">Top</a>
+          </div>
+        </div>
+
+        <form id="enquiryForm" class="enquiry-form" novalidate>
+          <div class="form-group">
+            <label for="customerName">Name</label>
+            <input type="text" id="customerName" name="customerName" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="customerEmail">Email</label>
+            <input type="email" id="customerEmail" name="customerEmail" placeholder="you@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="customerMessage">Snacks, Sweets, Pickles or Podis</label>
+            <textarea id="customerMessage" name="customerMessage" rows="3" placeholder="Tell us which snacks, sweets, pickles, or karam podis you want..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Enquiry</button>
+          <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bar">
+      <p><strong>Sanova<span class="brand-delight">Delight</span></strong> • Traditional Taste • Modern Twist</p>
+      <p>&copy; <span id="year">2026</span> SanovaDelight</p>
+    </div>
+  </footer>
+</body>
+</html>
